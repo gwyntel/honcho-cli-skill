@@ -6,8 +6,9 @@ description: >
   query the dialectic (chat/search); replay workspaces; ingest records.
   Use for any task needing introspection of a Honcho deployment, including
   verifying a recall/record memory loop works.
-version: "0.6.0"
-author: gwyntel
+metadata:
+  author: gwyntel
+  version: "0.6.0"
 allowed-tools: Bash(honcho:*), Bash(jq:*), Read, Grep
 ---
 
